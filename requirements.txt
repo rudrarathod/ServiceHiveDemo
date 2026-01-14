@@ -1,0 +1,27 @@
+# AutoStream Chatbot Dependencies
+
+# Core LangChain and LangGraph
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+
+# LLM Providers (choose one or more based on your needs)
+langchain-google-genai>=2.0.0  # For Google Gemini
+langchain-openai>=0.2.0        # For OpenAI GPT models
+langchain-ollama>=0.2.0        # For local Ollama models
+
+# LangChain Community & Extensions
+langchain-community>=0.3.0
+langchain-huggingface>=0.1.0
+langchain-text-splitters>=0.3.0
+
+# Vector Store & Embeddings
+faiss-cpu>=1.8.0
+sentence-transformers>=2.2.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Jupyter/IPython (if running in notebook)
+ipython>=8.12.0
+jupyter>=1.0.0
