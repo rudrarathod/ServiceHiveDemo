@@ -14,6 +14,19 @@ Watch the chatbot in action:
   </a>
 </div>
 
+---
+
+## 📂 Local Demo Video
+
+If you have downloaded this repository, you can watch the demo video directly:
+
+<div align="center">
+  <video width="480" controls>
+    <source src="/rudra_rathod_demo.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
 ## 🚀 Features
 
 - **Intent Classification**: Automatically detects user intent (greeting, product query, or high-intent purchase signals)
